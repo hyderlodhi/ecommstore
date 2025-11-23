@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Ecomm Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <h2>MyEcomm <span>Store</span></h2>
+        </div>
+
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>Contact</li>
+            <li>Winter Sale</li>
+            <li>Summer Clearance Sale</li>
+        </ul>
+
+        <div class="actions">
+            <button class="btn">Contact Us</button>
+            <div class="cart-btn" id="cart">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#1f1f1f">
+                    <path
+                        d="M280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM246-720l96 200h280l110-200H246Zm-38-80h590q23 0 35 20.5t1 41.5L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68-39.5t-2-78.5l54-98-144-304H40v-80h130l38 80Zm134 280h280-280Z" />
+                </svg>
+                <div class="length cart-length">0
+                    <!-- crcluer -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- SIDEBAR CART -->
+    <aside class="sidebar" id="sidebar">
+        <div class="colappase">
+            <button id="collapse">
+                >>>
+            </button>
+        </div>
+        <div class="sidebar-header">
+            <p>Cart</p>
+            <div class="cart-length insideLength">0</div>
+        </div>
+
+        <div class="cart-listing" id="cartListing">
+            <div class="cart-item">
+                <!-- <div class="product-img">
+                    <img src="https://zellbury.com/cdn/shop/files/MCSLH2501_BEIGE_5.jpg?v=1751622314" alt="">
+                </div>
+
+                <div class="right">
+                    <div class="productName">
+                        <div class="name">Sample Name</div>
+                        <div class="quantity">02</div>
+                    </div>
+
+                    <div class="price-row">
+                        <p class="price">2000</p>
+                        <div class="qty-actions">
+                            <button>-</button>
+                            <button>+</button>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+        <footer id="checkOut">
+            <div class="totals">
+                <div class="total-row">
+                    <span>Total:</span>
+                    <span id="total">0</span>
+                </div>
+                <div class="shipping-row">
+                    <span>Shipping Fee:</span>
+                    <span id="shipping">150</span>
+                </div>
+            </div>
+            <button id="checkoutBtn">Check Out</button>
+        </footer>
+
+    </aside>
+
+
+    <!-- HERO IMAGE -->
+    <div class="bg-img">
+        <img src="https://lesdeuxboutique.ch/site/assets/files/4898/les_deux_men_6177.2000x0.jpg" alt="Hero Banner">
+    </div>
+
+
+    <!-- CATEGORIES -->
+    <div class="categories-container">
+        <div class="box" id="menCatlouge">
+            <div class="img"><img src="https://www.stryx.com/cdn/shop/articles/man-looking-attractive.jpg?v=1666662774"
+                    alt=""></div>
+            <div class="title">Men</div>
+        </div>
+
+        <div class="box" id="womenCatlouge">
+            <div class="img">
+                <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+                    alt="">
+            </div>
+            <div class="title">Women</div>
+        </div>
+
+        <div class="box" id="kidsCatlouge">
+            <div class="img">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_ro-LPR9rwWhdIAsdYMgRLuQbF4BmVJ9TJA&s"
+                    alt="">
+            </div>
+            <div class="title">Kids</div>
+        </div>
+    </div>
+    <h2 class="section-title" id="categoryTitle">Category</h2>
+
+
+    <div class="products" id="productContainer">
+
+    </div>
+
+
+    <!-- TOP RATED -->
+    <h2 class="section-title">Top Rated</h2>
+
+    <div class="products">
+        <div class="product-card">
+            <img src="https://zellbury.com/cdn/shop/files/MCSLH2501_BEIGE_5.jpg?v=1751622314" alt="">
+            <div class="product-info">
+                <div class="product-title">Cuban T-Shirt</div>
+                <div class="desc">Swiss Made etc</div>
+                <div class="price">2000</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
